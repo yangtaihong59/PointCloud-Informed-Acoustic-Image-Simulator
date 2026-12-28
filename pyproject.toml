@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "piais"
+description = "PIAIS: simulate forward-looking sonar images from RGB-D images"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0 AND GPL-3.0-or-later"
+license-files = ["LICENSE", "LICENSES/*.txt"]
+authors = [{ name = "Taihong Yang" }]
+dependencies = ["numpy>=1.24", "opencv-python-headless>=4.7", "matplotlib>=3.7", "pyyaml>=6"]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+piais = "piais.cli:main"
+
+[tool.setuptools]
+packages = ["piais"]
+package-data = { piais = ["presets/*.yaml"] }
+
+[tool.setuptools.dynamic]
+version = { attr = "piais.__version__" }
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B905", "B018"]

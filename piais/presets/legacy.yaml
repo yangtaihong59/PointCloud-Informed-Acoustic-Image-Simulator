@@ -1,0 +1,24 @@
+# Behaviour of the research code this package replaces (January 2026), written out in full.
+# Use it to reproduce images made with that code. Settings that are known to distort the
+# image are marked; the README explains what they do.
+half_fov_deg: 20.468830853403723
+range_min: 0
+range_max: 10
+range_cells: 100
+bearing_cells: 100
+signal_rate: 0.5
+noise_rate: 0.5
+background: 1.5
+streaks: {cells: 10, rate: 0.02, range_std: 2, bearing_std: 1}
+glare: {cells: 20, rate: 0.001, range_std: 0.3, bearing_std: 10}
+echo: {enabled: 0.5, cells: 150, rate: 0.01, step: 0.09, max_steps: 15,
+       range_std: 0.25, bearing_std: 0.45, range_shift: 5}
+spread: 0.015
+spread_one_sided: true   # distorts: shifts points right and away from the sonar
+spread_in_clean: true    # distorts: the clean image is shifted too
+point_size: 1
+point_alpha: 0.1
+polar_height: 1500
+polar_aspect: 0.17862424621284784
+fan_width: 1000
+fan_apex_gap: 0.1        # distorts: ranges in the fan start 10% of the radius from the apex

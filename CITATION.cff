@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: If you use PIAIS, please cite the paper below.
+title: "PIAIS: PointCloud-Informed Acoustic Image Simulator"
+type: software
+version: 0.1.0
+license: Apache-2.0
+repository-code: https://github.com/yangtaihong59/PointCloud-Informed-Acoustic-Image-Simulator
+authors:
+  - family-names: Yang
+    given-names: Taihong
+preferred-citation:
+  type: article
+  title: Re-thinking Acoustic Image Enhancement Across Underwater Sonar and Medical Ultrasound
+  authors:
+    - family-names: Yang
+      given-names: Taihong
+    - family-names: Yao
+      given-names: Yiqing
+    - family-names: Zhuang
+      given-names: Long
+    - family-names: Li
+      given-names: Nuo
+    - family-names: Zhang
+      given-names: Tao
+    - family-names: Liu
+      given-names: Shede
+  journal: Expert Systems with Applications
+  start: "132159"
+  year: 2026
+  publisher:
+    name: Elsevier
